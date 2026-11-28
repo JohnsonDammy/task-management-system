@@ -4,6 +4,14 @@ A simple task management website built with Laravel 13 and PHP 8.3 or newer.
 
 This project was developed on Windows using **WampServer (WAMP) and MySQL**. Follow the steps below to run it on your own computer.
 
+## Find the project on GitHub
+
+You can also view and download this project from my public GitHub repository:
+
+[https://github.com/Jsonccode/task-management-system](https://github.com/Jsonccode/task-management-system)
+
+To download it from GitHub, click **Code**, then **Download ZIP**. Extract the ZIP and follow the setup steps below to run it on your computer. The GitHub link shows the source code and instructions; it is not a live version of the application.
+
 ## Project screenshot
 
 Here is an example of what the application looks like after adding a project and some tasks. A new installation starts empty; you can create your own projects and tasks.
