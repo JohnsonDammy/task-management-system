@@ -8,7 +8,7 @@ This project was developed on Windows using **WampServer (WAMP) and MySQL**. Fol
 
 You can also view and download this project from my public GitHub repository:
 
-[https://github.com/Jsonccode/task-management-system](https://github.com/Jsonccode/task-management-system)
+https://github.com/JohnsonDammy/task-management-system
 
 To download it from GitHub, click **Code**, then **Download ZIP**. Extract the ZIP and follow the setup steps below to run it on your computer. The GitHub link shows the source code and instructions; it is not a live version of the application.
 
